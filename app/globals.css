@@ -1,0 +1,105 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0d1117;
+  --foreground: #e6edf3;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+}
+
+/* Article content styling */
+.prose h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #f0883e;
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #21262d;
+}
+
+.prose h3 {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #e6edf3;
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.prose p {
+  color: #8b949e;
+  line-height: 1.8;
+  margin-bottom: 1rem;
+}
+
+.prose ul {
+  color: #8b949e;
+  margin-bottom: 1rem;
+  padding-left: 1.5rem;
+  list-style-type: disc;
+}
+
+.prose li {
+  margin-bottom: 0.25rem;
+  line-height: 1.7;
+}
+
+.prose strong {
+  color: #e6edf3;
+}
+
+.prose code {
+  background: #161b22;
+  padding: 0.15em 0.4em;
+  border-radius: 4px;
+  font-size: 0.9em;
+  font-family: var(--font-mono);
+  color: #f0883e;
+}
+
+/* Tier badge colors */
+.tier-S { background: #f0883e; color: #0d1117; }
+.tier-A { background: #3fb950; color: #0d1117; }
+.tier-B { background: #d29922; color: #0d1117; }
+.tier-C { background: #8b949e; color: #0d1117; }
+
+/* Table styling */
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.data-table th {
+  text-align: left;
+  padding: 0.75rem 1rem;
+  background: #161b22;
+  color: #8b949e;
+  font-weight: 600;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-bottom: 2px solid #21262d;
+}
+
+.data-table td {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #21262d;
+  color: #8b949e;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.data-table tr:hover td {
+  background: #161b22;
+}
